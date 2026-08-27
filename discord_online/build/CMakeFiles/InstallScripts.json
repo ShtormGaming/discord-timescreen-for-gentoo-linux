@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/chill/discord_online/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

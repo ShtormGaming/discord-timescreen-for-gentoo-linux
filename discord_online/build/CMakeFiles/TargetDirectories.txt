@@ -1,0 +1,5 @@
+/home/chill/discord_online/build/CMakeFiles/discord_online.dir
+/home/chill/discord_online/build/CMakeFiles/edit_cache.dir
+/home/chill/discord_online/build/CMakeFiles/rebuild_cache.dir
+/home/chill/discord_online/build/CMakeFiles/discord_online_autogen_timestamp_deps.dir
+/home/chill/discord_online/build/CMakeFiles/discord_online_autogen.dir
